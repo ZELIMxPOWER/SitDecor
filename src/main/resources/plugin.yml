@@ -1,0 +1,4 @@
+name: SitDecor
+version: '2.4'
+main: powerstudio.sitdecor.SitDecor
+api-version: '1.21.4'

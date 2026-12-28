@@ -1,0 +1,22 @@
+# дальность сидя, в блоках от опорного
+reach-side: 3
+reach-up: 4
+reach-down: 2
+
+# true - сидеть можно на любом твёрдом блоке (категории ниже можно выключать)
+any-block: true
+
+# true - на категории можно сидеть, false - нельзя
+categories:
+  carpets: true          # все ковры, включая моховые
+  wooden-slabs: true     # деревянные полублоки (и бамбуковые)
+  wooden-stairs: true    # деревянные лестницы
+  stone-slabs: true      # каменные, кирпичные, песчаник, кварц и прочие
+  stone-stairs: true
+  copper-slabs: true     # медные
+  copper-stairs: true
+
+# Отдельные блоки, которые нужно запретить, например:
+# exclude:
+#   - SMOOTH_STONE_SLAB
+exclude: []
