@@ -22,7 +22,7 @@ A lightweight sitting plugin for survival servers.
 
 ## 📥 Installation
 
-1. Download the latest `.jar` file from [Releases](....releases).
+1. Download the latest `.jar` file from [Releases](../../releases).
 
 2. Put the `.jar` into the `plugins/` folder and **restart** the server. *(Do not use `/reload`)*
 
